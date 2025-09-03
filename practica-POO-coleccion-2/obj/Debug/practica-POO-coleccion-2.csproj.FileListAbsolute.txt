@@ -1,0 +1,7 @@
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\C#-Programacion-II\practica-POO-coleccion-2\practica-POO-coleccion-2\bin\Debug\practica-POO-coleccion-2.exe.config
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\C#-Programacion-II\practica-POO-coleccion-2\practica-POO-coleccion-2\bin\Debug\practica-POO-coleccion-2.exe
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\C#-Programacion-II\practica-POO-coleccion-2\practica-POO-coleccion-2\bin\Debug\practica-POO-coleccion-2.pdb
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\C#-Programacion-II\practica-POO-coleccion-2\practica-POO-coleccion-2\obj\Debug\practica-POO-coleccion-2.csproj.AssemblyReference.cache
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\C#-Programacion-II\practica-POO-coleccion-2\practica-POO-coleccion-2\obj\Debug\practica-POO-coleccion-2.csproj.CoreCompileInputs.cache
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\C#-Programacion-II\practica-POO-coleccion-2\practica-POO-coleccion-2\obj\Debug\practica-POO-coleccion-2.exe
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\C#-Programacion-II\practica-POO-coleccion-2\practica-POO-coleccion-2\obj\Debug\practica-POO-coleccion-2.pdb
